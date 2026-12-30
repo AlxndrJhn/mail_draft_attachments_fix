@@ -1,0 +1,10 @@
+{
+  "name": "mail_draft_attachments_fix",
+  "private": true,
+  "license": "AGPL-3.0-or-later",
+  "type": "commonjs",
+  "scripts": {
+    "test": "php tests/run.php",
+    "package": "node scripts/package.js"
+  }
+}
