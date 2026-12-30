@@ -11,7 +11,7 @@
 	<description><![CDATA[When you reopen a draft that has attachments, Mail can save it once. Every later save fails with "Failed to save draft". This app makes the later saves work.
 
 Requires the Mail app. This is an unofficial add-on. It is not made or supported by the developers of Mail.]]></description>
-	<version>0.1.0</version>
+	<version>0.1.1</version>
 	<licence>agpl</licence>
 	<author>Alex</author>
 	<namespace>MailDraftAttachmentsFix</namespace>
