@@ -14,9 +14,26 @@ You need Nextcloud 32 to 35 with the Mail app.
 
 1. Download `mail_draft_attachments_fix.tar.gz` from the [releases](https://github.com/AlxndrJhn/mail_draft_attachments_fix/releases).
 2. Unpack it into the `custom_apps` (or `apps`) folder of your Nextcloud.
-3. Enable **Mail Draft Attachments Fix** in the app settings, or run `occ app:enable mail_draft_attachments_fix`.
+3. Click your profile picture in the top right corner and open **Apps**.
 
-Mail's files are not modified, so its updates work as usual. Disable the app to go back to Mail's own behaviour.
+   <img src="docs/apps-menu.png" alt="Profile menu of Nextcloud with the entry Apps highlighted" width="307">
+
+4. Choose **Disabled apps** in the sidebar and click **Enable** next to **Mail Draft Attachments Fix**.
+
+   <img src="docs/enable.png" alt="Apps page with Disabled apps and the button Enable of Mail Draft Attachments Fix highlighted" width="700">
+
+Instead of steps 3 and 4 you can run `occ app:enable mail_draft_attachments_fix`.
+
+Mail's files are not modified, so its updates work as usual.
+
+## Uninstall
+
+1. Open **Apps** as above, choose **Active apps** and click **Disable** next to **Mail Draft Attachments Fix**.
+2. Choose **Disabled apps**, open the **…** menu next to **Mail Draft Attachments Fix** and click **Remove**.
+
+   <img src="docs/remove.png" alt="Menu of Mail Draft Attachments Fix on the Apps page with the entry Remove highlighted" width="700">
+
+Instead you can run `occ app:remove mail_draft_attachments_fix`. Mail then behaves as before. Reload it if it is open.
 
 ## How it works
 
